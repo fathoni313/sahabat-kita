@@ -461,7 +461,7 @@ export default function App() {
 
   // --- EFEK 2: SINKRONISASI DATA FIRESTORE ---
   useEffect(() => {
-    if (!user) return;
+  
 
     // 1. Produk
     const prodCol = collection(db, 'artifacts', appId, 'public', 'data', 'products');
